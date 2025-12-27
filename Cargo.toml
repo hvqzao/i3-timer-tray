@@ -1,0 +1,15 @@
+[package]
+name = "timer-tray"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+libappindicator = "0.9"
+gtk = "0.18"
+glib = "0.18"
+
+[profile.release]
+strip = true
+opt-level = "z"
+lto = true
+codegen-units = 1
